@@ -1,0 +1,120 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.Footer {
+    width: 1440px;
+    height: 225.75px;
+    gap: 44px;
+    padding-top: 33px;
+    padding-right: 84px;
+    padding-bottom: 33px;
+    padding-left: 84px;
+    display: flex;
+    background: linear-gradient(91.74deg, #0B5BA8 30.91%, #299BD8 100.98%);
+}
+
+.Bio {
+    width: 592px;
+    height: 145px;
+    gap: 14px;
+}
+
+.Bio img {
+    width: 173.7px;
+    height: 32px;
+    top: 0.53px;
+}
+
+.Bio p {
+    width: 592px;
+    height: 145px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 27px;
+    letter-spacing: 0%;
+    color: #fff;
+    position: relative;
+    top: 14px;
+}
+
+.line {
+    height: 156.8px;
+    width: 1px;
+    border-width: 1px;
+    border: 1px solid #FFFFFF33;
+    /* margin: 0px 4.4px; */
+    position: relative;
+}
+
+.Links {
+    width: 592px;
+    height: 159.75px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.social_icons {
+    width: 150px;
+    height: 50px;
+    position: relative;
+    top: -70px;
+    display: flex;
+    flex-direction: row;
+    display: flex;
+    justify-content: space-between;
+}
+
+.Icons {
+    width: 30px;
+    height: 30px;
+    object-fit: cover;
+    position: relative;
+    background-repeat: no-repeat;
+}
+
+.Icons img {
+    width: 30px;
+    height: 30px;
+    object-fit: cover;
+    position: relative;
+    background-repeat: no-repeat;
+}
+
+.Footer_links {
+    width: 197.33px;
+    height: 159.7px;
+}
+
+.Footer_links h1 {
+    font-family: Roboto;
+    font-weight: 500;
+    line-height: 27px;
+    letter-spacing: 0%;
+    width: 174.7px;
+    height: 27px;
+    font-size: 24px;
+    color: #fff;
+}
+
+.Footer_links ul {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    position: relative;
+    top: 20px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    list-style: none;
+}
+
+.Footer_links ul a {
+    text-decoration: none;
+    color: #fff;
+}

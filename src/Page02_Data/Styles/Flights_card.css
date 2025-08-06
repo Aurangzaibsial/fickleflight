@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.Flights_Showcase {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.Flight_cards {
+    width: 746px;
+    height: 100px;
+    padding-right: 6px;
+    padding-left: 25px;
+    border-radius: 6px;
+    border: 0.7px solid #CECECE;
+    display: flex;
+    gap: 50px;
+    font-family: Roboto;
+    justify-content: space-between;
+}
+
+.Airline_section {
+    width: max-content;
+    height: 46px;
+    display: flex;
+    gap: 7px;
+    position: relative;
+    top: 27px;
+    align-content: center;
+}
+
+.Airline_section .airline_name {
+    position: relative;
+    top: 13.5px;
+    width: 115px;
+    height: 19px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 13.7px;
+    line-height: 100%;
+    letter-spacing: 0.26px;
+    color: #57575D;
+}
+
+.Flights_details_section {
+    width: 331px;
+    height: 55px;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    top: 22.5px;
+}
+
+.Flight_duration {
+    width: 121px;
+    height: 55px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.Flight_price {
+    width: 128px;
+    height: 100px;
+    border-left: 1px solid #E8E8E8;
+}
+
+.departure_details {
+    width: 93px;
+    height: 52px;
+}
+
+.departure_details h1 {
+    width: max-content;
+    height: 25px;
+    position: relative;
+    top: 1.5px;
+    font-weight: 700;
+    font-size: 21px;
+    line-height: 100%;
+    letter-spacing: 0.32px;
+    color: #1262AF;
+}
+
+.departure_details h2 {
+    width: 74px;
+    height: 19px;
+    position: absolute;
+    top: 34.5px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0.26px;
+    color: #646468;
+}
+
+.Flight_duration h2 {
+    width: 121;
+    height: 19;
+    top: 36px;
+    left: 106.12px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0.21px;
+    text-align: center;
+    color: #8E8E94;
+}
+
+.Flight_price h1 {
+    width: 128px;
+    height: 28px;
+    font-weight: 900;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0.34px;
+    text-align: center;
+    color: #FBA403;
+    position: relative;
+    top: 36px;
+}
+
+.Show_more_btn {
+    width: 220px;
+    height: 72px;
+    border-radius: 6px;
+    background-color: #1262AF;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 4%;
+    text-align: center;
+}

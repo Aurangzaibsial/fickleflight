@@ -1,0 +1,250 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.Hero_section {
+    width: 1440px;
+    height: 640px;
+}
+
+.search_section {
+    position: absolute;
+    width: 1440px;
+    height: 640px;
+    /* background-color: lightcoral; */
+    /* background: linear-gradient(78.78deg, #114F8B -3.12%, #2A9AD7 103.77%); */
+    /* background-color: linear-gradient(78.78deg, #114F8B -3.12%, #2A9AD7 103.77%),; */
+    background:
+        url('../Images/BannerBackground.png'),
+        linear-gradient(78.78deg, #114F8B -3.12%, #2A9AD7 103.77%);
+        
+    background-size: cover;
+}
+
+.title {
+    width: 1160px;
+    height: 104px;
+    gap: 5px;
+    /* margin: 0px auto; */
+    position: absolute;
+    top: 167.5px;
+    left: 127px;
+    /* border: 2px solid; */
+    /* background-color: #1262AF; */
+}
+
+.text_area1 {
+    width: 1160px;
+    height: 67px;
+}
+
+.text_area2 {
+    position: relative;
+    top: -32px;
+    width: 1160px;
+    height: 32px;
+}
+
+.title .text_area1 h1 {
+    font-family: "Baloo Bhaijaan 2", sans-serif;
+    font-weight: 700;
+    font-size: 61px;
+    line-height: 67px;
+    letter-spacing: 0%;
+    text-align: center;
+    position: relative;
+    top: -40px;
+    color: #fff;
+}
+
+.title .text_area2 h1 {
+    font-family: "Roboto", sans-serif;
+    color: #fff;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0%;
+    text-align: center;
+    position: relative;
+    top: -15px;
+}
+
+.search_form {
+    width: 1160px;
+    height: 158px;
+    gap: 4px;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 0px auto;
+    background-color: rgba(255, 255, 255, 1);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    top: 314.5px;
+}
+
+.form_title {
+    width: 1100px;
+    height: 48px;
+    gap: 5px;
+    padding: 5px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.form_title h1 {
+    color: #303030;
+    width: 888.5px;
+    height: 23px;
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 4%;
+    text-transform: uppercase;
+}
+
+.flight_options {
+    width: 216.5px;
+    height: 38px;
+    gap: 5px;
+    position: relative;
+    top: 5px;
+    display: flex;
+}
+
+
+.radio1 {
+    width: 86px;
+    height: 38px;
+}
+
+.radio2 {
+    width: 110.5px;
+    height: 38px;
+    padding: 10px;
+}
+
+.btn {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    gap: 10px;
+    top: 5px;
+}
+
+.lab {
+    position: absolute;
+    top: 7px;
+    color: #303030;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    letter-spacing: 0.15px;
+    cursor: pointer;
+}
+
+.radio1 .lab {
+    left: 30px;
+    top: 2px;
+}
+
+.radio2 .lab {
+    left: 130px;
+    top: 2px;
+}
+
+.form_inputs {
+    width: 1110px;
+    height: 66px;
+}
+
+.inputs_row {
+    width: 1120px;
+    height: 66px;
+    padding: 5px;
+    gap: 10px;
+    display: flex;
+    margin: 0px auto;
+}
+
+.field {
+    width: 305.33px;
+    height: 56px;
+    display: flex;
+    flex-direction: row;
+    gap: 3px;
+    position: relative;
+    left: 0px;
+}
+
+.label_container {
+    position: relative;
+    top: -13px;
+    width: 62px;
+    height: 0px;
+    gap: 10px;
+    padding: 0px 4px;
+    z-index: 2;
+}
+
+.input_field label {
+    position: relative;
+    left: 5px;
+    width: 100px;
+    background-color: #fff;
+    height: 12px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 12px;
+    letter-spacing: 0.15px;
+    vertical-align: middle;
+}
+
+.input_field {
+    width: 305px;
+    height: 56px;
+    border-radius: 4px;
+    border: 1px solid rgba(0, 0, 0, 0.23);
+    position: relative;
+}
+
+
+.input_container {
+    width: 303px;
+    height: 54px;
+    font-size: 20px;
+    padding: 15px;
+    top: -21px;
+    position: relative;
+    border-radius: 4px;
+    border: none;
+}
+
+.button_group {
+    position: relative;
+    top: -5px;
+    width: 149px;
+    height: 56px;
+    padding: 5px;
+    gap: 10px;
+}
+
+.Search_button {
+    width: 164px;
+    height: 56px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    background-color: #F99A0E;
+    color: #fff;
+}

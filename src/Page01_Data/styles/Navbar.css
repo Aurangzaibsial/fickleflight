@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.Top_header {
+    width: 1440px;
+    height: 77px;
+    gap: 10px;
+    padding: 0.1px;
+    /* padding: 22px 80px; */
+    background-color: #fff;
+}
+
+.Navbar {
+    position: relative;
+    width: 1280px;
+    height: 36px;
+    display: flex;
+    justify-content: space-between;
+    margin: 22px 80px;
+}
+
+.logo img {
+    width: 174px;
+    height: 33px;
+    position: relative;
+    top: 3px;
+    color: #424242;
+}
+
+
+.Navigation {
+    width: 368px;
+    height: 36px;
+    gap: 36px;
+    padding: 0px;
+    display: flex;
+}
+
+.Navigation_menu {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    width: 260px;
+    height: 16px;
+    gap: 24px;
+    margin: 7px 0px;
+    padding: 0px;
+}
+
+.Navigation_menu li {
+    text-decoration: none;
+    cursor: pointer;
+    color: #424242;
+}
+
+.Navigation_menu :first-child{
+    text-decoration: none;
+    color: #1262AF;
+    color: #424242;
+}
+
+.profile {
+    width: 72px;
+    height: 36px;
+    gap: 12px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.bell {
+    width: 24px;
+    height: 24px;
+    position: relative;
+    top: 6px;
+}
+
+.DP {
+    width: 36px;
+    height: 36px;
+    /* gap: 10px; */
+    border-radius: 38px;
+    position: relative;
+    top: 0px;
+    right: 0px;
+}
+

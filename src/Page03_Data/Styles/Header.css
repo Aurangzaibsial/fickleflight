@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400..800&display=swap');
+
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.Header {
+    width: 1440px;
+    height: 193px;
+    background: url(../Images/Header\ Background.png),
+        linear-gradient(#0B5BA8, #299BD8);
+    background-size: cover;
+}
+
+.Header>div:nth-child(1) {
+    width: 1440px;
+    height: 97px;
+    position: relative;
+    top: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 0px 80px;
+}
+
+.Header div div {
+    width: 347px;
+    height: 41px;
+    display: flex;
+    gap: 8px;
+}
+
+.Header div h1 {
+    font-family: "Baloo Bhaijaan 2", sans-serif;
+    font-weight: 700;
+    font-size: 42px;
+    line-height: 48px;
+    letter-spacing: 2%;
+    width: 1280px;
+    height: 48px;
+    color: #fff;
+}
+
+.Header div div button {
+    width: 157px;
+    height: 41px;
+    gap: 10px;
+    padding: 11px 21px;
+    border-width: 1px;
+    border-radius: 27px;
+    background: transparent;
+    cursor: pointer;
+    border: 1px solid #fff;
+    color: #fff;
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 4%;
+    text-align: center;
+    text-transform: capitalize;
+}
+
+.Header div div button:first-child {
+    color: #1262AF;
+    background: #FFFFFF;
+}
+
+.Hotel_Results {
+    width: 1440px;
+    height: 1062px;
+    gap: 20px;
+    padding: 50px 80px;
+    background-color: lightblue;
+}
+
+.Results_Sumary {
+    width: 1280px;
+    height: 24px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    color: #303030;
+}
+
+.top_results {
+    width: 1194px;
+    height: 21px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 4%;
+    text-transform: uppercase;
+}
+
+.top_results .results h1 {
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 4%;
+    text-transform: uppercase;
+}
+
+.Filters {
+    width: 86px;
+    height: 24px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+}
+
+.Filters h1 {
+    width: 48px;
+    height: 19px;
+    position: relative;
+    top: 2.5px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 4%;
+}
+
+.Filters img {
+    background-size: cover;
+    width: 24px;
+    height: 24px;
+}

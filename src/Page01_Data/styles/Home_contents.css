@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.Home_content {
+    width: 1440px;
+    height: 1712.4px;
+    position: relative;
+    top: 80px;
+    padding: 0px 80px;
+}
+
+.upcoming_flights {
+    width: 1280px;
+    height: 321.4px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.recent_searches {
+    width: 1280px;
+    height: 41px;
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 4%;
+    text-transform: uppercase;
+    color: #303030;
+}
+
+.flight_details {
+    width: 1280px;
+    height: 280.4px;
+    display: flex;
+    position: relative;
+    gap: 36px;
+}
+
+.departures {
+    display: flex;
+    position: relative;
+    width: 1280px;
+    height: 112px;
+    gap: 15px;
+}
+
+.departure {
+    width: 100%;
+    height: 72;
+    gap: 21px;
+    border-radius: 8px;
+    border: 1px solid #EAEAEA;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.to_earn {
+    width: 100%;
+    height: 28px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    position: relative;
+}
+
+.dep_time {
+    width: 217px;
+    height: 23px;
+    margin: 0px auto;
+    text-align: center;
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0.5px;
+    text-transform: capitalize;
+}
+
+.from_details,
+.to_details {
+    width: max-content;
+    height: 28px;
+    display: flex;
+    justify-content: space-between;
+    color: #1262AE;
+}
+
+.to_details {
+    position: relative;
+    top: -10px;
+}
+
+.from_details h1 {
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: 4%;
+    text-transform: capitalize;
+}
+
+.duration {
+    width: 117.3px;
+    height: 28px;
+    position: absolute;
+    left: 234px;
+}
+
+.duration img {
+    width: 117.3px;
+    height: 28px;
+    background-repeat: no-repeat;
+}
+
+.prepare_menu {
+    width: 100%;
+    height: 132px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.menu_title {
+    width: 100%;
+    height: 21px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 4%;
+    text-transform: uppercase;
+    color: #CECECE;
+}
+
+.trips_menu {
+    width: 100%;
+    height: 91.4px;
+    display: flex;
+    justify-content: space-between;
+    /* border: 1px solid; */
+}
+
+.trip_menu_items {
+    width: 65.4px;
+    height: 91.4px;
+    /* gap: 8px; */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    object-fit: cover;
+    /* gap: 172.77px; */
+    text-align: center;
+}
+
+.trip_menu_items img {
+    width: 65px;
+    height: 65px;
+}
+
+.trip_menu_items h1 {
+    width: 100%;
+    height: 18px;
+    font-family: Roboto;
+    font-weight: 400;   
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 4%;
+    text-align: center;
+    color: #8E8E94;
+    position: relative;
+}

@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.Search_results {
+    width: 1440px;
+    height: 989px;
+    padding: 50px 80px;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.Search_filter {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 253px;
+    height: 666px;
+    gap: 39px;
+}
+
+.Results_section {
+    width: 1027px;
+    height: 889px;
+    display: flex;
+    gap: 24px;
+}
+
+.Flights_card {
+    width: 746px;
+    height: 889px;
+    display: flex;
+    gap: 12px;
+}
+.Search_filter .Filter_menu{
+    position: relative;
+    top: 0px;
+}
+.Search_filter :last-child{
+    top: 39px;
+}
+
+.Search_filter p {
+    width: 228px;
+    height: 47px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0.26px;
+    color: #57575D;
+    border-bottom: 1px solid #EAEAEA;
+}
+
+.Filter_menu{
+    width: 100%;
+    height: 106px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.Filter_option {
+    width: 65px;
+    height: 26px;
+    color: #57575D;
+    position: relative;
+    top: -10px;
+}
+.Filter_data span {
+    width: 50px;
+    height: 20px;
+    position: relative;  
+    top: -4px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 100%;
+    letter-spacing: 0.26px;
+    color: #57575D;
+}
+
+.Filter_data :last-child{
+    top: -4.5px;
+}
+
+.Filter_data input{
+    width: 20px;
+    height: 20px;
+    border: 1px solid #ADB2B7;
+}
+

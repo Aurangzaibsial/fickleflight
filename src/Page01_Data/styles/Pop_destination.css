@@ -1,0 +1,196 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.Pop_destination_main {
+    width: 1280px;
+    height: 268px;
+    display: flex;
+    gap: 24px;
+    position: relative;
+    top: 80px;
+    flex-direction: column;
+}
+
+.destination_tile {
+    width: 100%;
+    height: 62px;
+    display: flex;
+}
+
+.title_container {
+    width: 1048.5px;
+    height: 62px;
+    gap: 6px;
+}
+
+.view_all_app {
+    width: 231.4px;
+    height: 24px;
+    gap: 10px;
+    border-radius: 31px;
+    display: flex;
+    position: absolute;
+    top: 19px;
+    left: 1048.6px;
+}
+
+.view_all_app a {
+    text-decoration: none;
+    color: #1262AE;
+    height: 24px;
+    display: block;
+}
+
+.view_btn {
+    width: 185px;
+    height: 21px;
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 4%;
+    text-align: right;
+}
+
+.arrow,
+.arrow_right {
+    object-fit: cover;
+    width: 24px;
+    height: 24px;
+    background-color: none;
+    position: relative;
+    top: -2px;
+    left: -1px;
+    color: #1262AE;
+}
+
+.titles {
+    width: 1048.6px;
+    font-family: Roboto;
+    font-weight: 700;
+    line-height: 100%;
+    letter-spacing: 4%;
+    color: #303030;
+}
+
+.title1 {
+    height: 21px;
+    font-size: 18px;
+    color: #1262AE;
+}
+
+.title2 {
+    position: absolute;
+    /* top: 25px; */
+    height: 35px;
+    font-size: 30px;
+    color: #303030;
+}
+.title2_container{
+    position: relative;
+    top: 6px;
+}
+
+.cards_container {
+    width: 1280px;
+    height: 182px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.col {
+    width: 320px;
+    height: 182px;
+    padding: 0px 16px;
+    gap: 10px;
+    border-radius: 10px;
+}
+
+
+.city_card {
+    width: 288px;
+    height: 182px;
+    border-radius: 10px;
+}
+
+.col img {
+    object-fit: cover;
+    width: 288px;
+    height: 182px;
+    z-index: 2;
+    border-radius: 10px;
+}
+
+.cards_details {
+    width: 287.4px;
+    height: 75px;
+    padding: 8px 12px;
+    position: relative;
+    left: 0.29px;
+    top: -186px;
+    z-index: 1;
+    display: flex;
+    flex-direction: row;
+}
+
+.city_card{
+    text-decoration: none;
+    color: #fff;
+}
+
+.view_all_app{
+    margin-left: 16px;
+    text-decoration: none;
+    color: #1262AE;
+}
+
+.cards_details .city_name {
+    width: 172.5px;
+    height: 23px;
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 2%;
+    color: #fff;
+}
+
+.cards_details .cards_info {
+    width: 91px;
+    height: 59px;
+}
+
+.cards_info .from {
+    width: 52.5px;
+    height: 19px;
+    position: absolute;
+    top: 8px;
+    left: 222.88px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 4%;
+    text-align: right;
+    text-transform: uppercase;
+}
+
+.cards_info .price {
+    position: absolute;
+    width: 91px;
+    height: 38px;
+    top: 29px;
+    left: 184.49px;
+    font-family: "Baloo 2", sans-serif;
+    font-weight: 800;
+    font-size: 38px;
+    line-height: 38px;
+    letter-spacing: 0%;
+    text-align: right;
+}

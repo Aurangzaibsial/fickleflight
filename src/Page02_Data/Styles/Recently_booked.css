@@ -1,0 +1,267 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.Recently_booked {
+    width: 257px;
+    height: 635px;
+    display: flex;
+    gap: 18px;
+    flex-direction: column;
+    padding-bottom: 20px;
+    border-top-right-radius: 6px;
+}
+
+.Recently_booked .Recent_banner {
+    width: 257px;
+    height: 33px;
+    border-bottom: 1px solid #EAEAEA;
+    color: #1262AE;
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 4%;
+    text-transform: uppercase;
+}
+
+.Bookings_showcase {
+    width: 257px;
+    height: 564px;
+    gap: 12px;
+    display: flex;
+    flex-direction: column;
+}
+
+.booking_cards {
+    width: 257px;
+    height: 166px;
+    gap: 10px;
+    border-radius: 6px;
+    border: 1px solid;
+    padding: 10px;
+}
+
+.Booking_card {
+    width: 257px;
+    height: 166px;
+    border-radius: 6px;
+    border-width: 1px;
+    padding: 10px;
+    border: 1px solid #EAEAEA;
+    display: flex;
+    flex-direction: column;
+}
+
+.Booking_card>div:nth-child(1) {
+    width: 237px;
+    height: 24px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.Booking_card>div:nth-child(2) {
+    width: 237px;
+    height: 52px;
+    margin: 10px 0px;
+    border-radius: 4px;
+    padding: 8px;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.Booking_card>div:nth-child(3) {
+    width: 237px;
+    height: 16px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 4px;
+
+}
+
+.Booking_card>div:nth-child(4) {
+    width: 237px;
+    height: 24px;
+    justify-content: space-between;
+    padding-top: 8px;
+    border-top: 1px solid #EAEAEA;
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    padding: 0.001px;
+}
+
+/* Flights Name and Price */
+.Booking_card>div:nth-child(1)>div:nth-child(1) {
+    width: 131px;
+    height: 24px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.Booking_card div:nth-child(1) div:nth-child(1) img {
+    width: 24px;
+    height: 24px;
+    padding: 2px;
+}
+
+.Booking_card div:nth-child(1) div:nth-child(1) h1 {
+    width: 103px;
+    height: 16px;
+    font-family: Inter;
+    font-weight: 400;
+    font-size: 7px;
+    line-height: 16px;
+    letter-spacing: 0%;
+    color: #7E8B97;
+}
+
+.Booking_card>div:nth-child(1)>div:nth-child(2) h1 {
+    width: 47px;
+    height: 24px;
+    margin-top: 0px;
+    position: relative;
+    right: 0px;
+    font-family: Inter;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: right;
+    color: #191919;
+}
+
+/* Flights From And To */
+.Booking_card>div:nth-child(2)>div:nth-child(1),
+.Booking_card>div:nth-child(2)>div:nth-child(3) {
+    width: 70px;
+    height: 36px;
+    gap: 2px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.Booking_card>div:nth-child(2) img {
+    width: 47.8px;
+    height: 12px;
+}
+
+.Booking_card>div:nth-child(2)>div:nth-child(1) h1,
+.Booking_card>div:nth-child(2)>div:nth-child(3) h1 {
+    width: 27px;
+    height: 19px;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    border: none;
+    color: #1262AF;
+}
+
+.Booking_card>div:nth-child(2)>div:nth-child(1) h2,
+.Booking_card>div:nth-child(2)>div:nth-child(3) h2 {
+    width: 100px;
+    height: 15px;
+    border: none;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #7E8B97;
+}
+
+/* Passengers Details */
+.Booking_card>div:nth-child(3)>div:nth-child(1),
+.Booking_card>div:nth-child(3)>div:nth-child(2) {
+    height: 16px;
+    width: 108.5px;
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+}
+
+.Booking_card>div:nth-child(3)>div:nth-child(1) img,
+.Booking_card>div:nth-child(3)>div:nth-child(2) img {
+    width: 16px;
+    height: 16px;
+}
+
+.Booking_card>div:nth-child(3) h1 {
+    width: 58px;
+    height: 15px;
+    display: flex;
+    align-items: center;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #7E8B97;
+}
+
+.Booking_card>div:nth-child(4)>h1:nth-child(1) {
+    width: max-content;
+    height: 16px;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0%;
+}
+
+.Booking_card>div:nth-child(4)>h1:nth-child(1) span {
+    color: #457EFF;
+}
+
+.Booking_card>div:nth-child(4)>h1:nth-child(2) {
+    width: 43px;
+    height: 16px;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0%;
+    color: #FBA403;
+}
+
+button {
+    width: 257px;
+    height: 30px;
+    padding: 7px 10px;
+    /* gap: 4px; */
+    border-radius: 3px;
+    outline: none;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #1262AF0F;
+}
+
+button h1 {
+    width: max-content;
+    height: 16px;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0%;
+    color: #1262AF;
+}
+
+button img {
+    width: 16px;
+    height: 16px;
+}

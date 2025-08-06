@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.Footer_section {
+    width: 1440px;
+    height: 755px;
+    position: relative;
+    /* top: 128px; */
+    display: flex;
+    flex-direction: column;
+}
+
+.subscribe_section {
+    width: 1440px;
+    height: 529px;
+    background-color: #F3F7FB;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:
+        url('../Images/Subscribe section background.png'),
+        linear-gradient(78.78deg, #114F8B -3.12%, #2A9AD7 103.77%);
+    background-size: cover;
+}
+
+.feedback_form {
+    width: 509px;
+    height: 435px;
+    padding: 20px;
+    top: 52px;
+    left: 445.5px;
+    /* background-color: lightblue; */
+}
+
+.Form_header {
+    width: 509px;
+    height: 55px;
+    gap: 7px;
+}
+
+
+.Form_header .f_subtext {
+    width: 469px;
+    height: 21px;
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 4%;
+    text-align: center;
+    text-transform: uppercase;
+    text-align: center;
+    color: #1262AE;
+}
+
+.Form_header .f_title {
+    position: relative;
+    width: 469px;
+    height: 35px;
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #434343;
+}
+
+.footer_form {
+    position: relative;
+    top: 30px;
+    width: 469px;
+    height: 300px;
+    padding: 28px 30px;
+    border-width: 1px;
+    border-radius: 12px;
+    background-color: #fff;
+}
+
+.form_text {
+    width: 406px;
+    height: 34px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 34px;
+    letter-spacing: 0%;
+    color: #576074;
+}
+
+.form_fields {
+    position: relative;
+    width: 406px;
+    height: 122px;
+    gap: 10px;
+    top: 17px;
+}
+
+.form_fields input {
+    width: 406px;
+    height: 56px;
+    padding: 0px 12px;
+    border: 1px solid #D9D9D9;
+    border-radius: 4px;
+    background: transparent;
+}
+
+.Email {
+    position: relative;
+    top: 10px;
+}
+
+.form_fields button {
+    width: 164px;
+    height: 56px;
+    border-radius: 4px;
+    background-color: #F99A0E;
+    position: relative;
+    top: 26px;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+}

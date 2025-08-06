@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+Bhai+2:wght@400..800&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.Page2 {
+    width: 1440px;
+    height: 2182px;
+    color: #fff;
+}
+
+.Search_results_section {
+    width: 1440px;
+    height: 362px;
+    display: flex;
+    gap: 10px;
+    background: url(../Images/Banner\ BackgroundRP.png),
+        linear-gradient(78.78deg, #114F8B -3.12%, #2A9AD7 103.77%);
+    background-size: cover;
+
+}
+
+.Search_Title {
+    width: 1440px;
+    height: 193px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    top: 84.5px;
+    gap: 20px;
+    padding: 0px 80px;
+}
+
+.Search_form_Title {
+    width: 1280px;
+    height: 106px;
+    border-radius: 10px;
+    /* padding: 20px; */
+}
+
+.Search_form_Title h1 {
+    width: 1280px;
+    height: 67px;
+    text-align: left;
+    font-family: "Baloo Bhai 2", sans-serif;
+    font-weight: 900;
+    font-size: 50px;
+    line-height: 67px;
+    letter-spacing: 0%;
+    color: #fff;
+}
+
+.Search_form {
+    width: 1280px;
+    height: 106px;
+    border-radius: 10px;
+    padding: 20px;
+    background-color: #fff;
+}
+
+.Search_form label {
+    color: #00000099;
+}
